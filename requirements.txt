@@ -1,0 +1,6 @@
+Titanic-Survival-Analyzer/
+│
+├── README.md
+├── requirements.txt
+├── TitanicFile.py
+└── titanic.parquet   # (Do NOT upload if it's large or proprietary; see note below)
